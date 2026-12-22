@@ -50,13 +50,7 @@ Another School Management System build with Laravel and PHP 7
 
 #### Enterprise Edition
 
-- Website: [http://demo.cloudschoolbd.com](http://demo.cloudschoolbd.com)
-- App login: [http://demo.cloudschoolbd.com/login](http://demo.cloudschoolbd.com/login)
-
-  | Username   | Password |
-  | ---------- | :------- |
-  | superadmin | super99  |
-  | admin      | demo123  |
+- Self-hosted: run locally following the installation steps below.
 
 ## Features
 
