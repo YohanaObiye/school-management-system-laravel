@@ -1,6 +1,5 @@
 ## CloudSchool
 
-[![Codeship Status for hrshadhin/school-management-system](https://app.codeship.com/projects/09010350-b97f-0136-1477-5a7589b245e6/status?branch=master)](https://app.codeship.com/projects/312233)
 [![license](https://img.shields.io/badge/license-AGPL-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![php](https://img.shields.io/badge/php-7.2-brightgreen.svg?logo=php)](https://www.php.net)
 [![laravel](https://img.shields.io/badge/laravel-6.x-orange.svg?logo=laravel)](https://laravel.com)
@@ -16,7 +15,7 @@
 
 Another School Management System build with Laravel and PHP 7
 
-## :loudspeaker: **For Enterprise Edition(EE) checkout [here](https://github.com/hrshadhin/school-management-system/tree/empty)**
+## :loudspeaker: **For Enterprise Edition(EE) checkout the project's documentation**
 
 ## Index
 
@@ -128,7 +127,7 @@ Another School Management System build with Laravel and PHP 7
 - Ctype PHP Extension
 - JSON PHP Extension
 - MySQL >= 5.6 `OR` MariaDB >= 10.1
-- [hrshadhin/laravel-userstamps](https://github.com/hrshadhin/laravel-userstamps.git) [**Already Installed**]
+- [laravel-userstamps (laravel-userstamps)](https://github.com/laravel-userstamps (laravel-userstamps).git) [**Already Installed**]
 - NodeJS, npm, webpack
 
 #### Download and setup
@@ -251,20 +250,14 @@ Don't be shy to make some PR's here :smile:
 
 #### Contributers
 
-A big shout out to all the contributers, more specifically to these guys
-
-- [H.R. Shadhin](https://github.com/hrshadhin)
-- [Ashutosh Das](https://github.com/pyprism)
-- [order4adwriter](https://github.com/order4adwriter)
-- [Zahid Irfan](https://github.com/zahidirfan)
-- [Oshane Bailey](https://github.com/b4oshany)
+Contributions are welcome. See the Contributing section above.
 
 ## Issues
 
 [:arrow_up: Back to top](#index)
 
 - If you faced any problems, first check previous issue list. If doesn't exists then create a new one.
-- You can report the bugs at the [issue tracker](https://github.com/hrshadhin/school-management-system/issues)
+- You can report the bugs at the issue tracker of this repository
 - If you discover a security vulnerability within CloudSchool app, please send an e-mail to [sos@cloudschoolbd.com](mailto:sos@cloudschoolbd.com). All security vulnerabilities will be promptly addressed.
 
 ## License
